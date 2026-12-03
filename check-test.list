@@ -1,0 +1,77 @@
+# IP-CIDR,142.251.215.0/24,no-resolve
+
+#我的域名
+DOMAIN-SUFFIX,tw.990903.xyz
+
+# IP地址查询
+DOMAIN-SUFFIX,1-b.net
+DOMAIN-SUFFIX,888005.xyz
+DOMAIN-SUFFIX,checkip.amazonaws.com
+DOMAIN-SUFFIX,ifconfig.me
+DOMAIN-SUFFIX,ip-api.com
+DOMAIN-SUFFIX,ip111.cn
+DOMAIN-SUFFIX,ip125.com
+DOMAIN-SUFFIX,ipfingerprints.com
+DOMAIN-SUFFIX,ipleak.net
+DOMAIN-SUFFIX,iplocation.net
+DOMAIN-SUFFIX,ipscore.com
+DOMAIN-SUFFIX,ipinfo.io
+DOMAIN-SUFFIX,jsonp-ip.com
+DOMAIN-SUFFIX,myip.com
+DOMAIN-SUFFIX,myip.ms
+DOMAIN-SUFFIX,myipaddress.com
+DOMAIN-SUFFIX,whatismyipaddress.com
+DOMAIN-SUFFIX,whatsmyip.org
+DOMAIN-SUFFIX,ip.sb
+DOMAIN-SUFFIX,nperf.net
+DOMAIN-SUFFIX,nperf.com
+
+# DNS泄漏测试
+DOMAIN-SUFFIX,browserleaks.com
+DOMAIN-SUFFIX,browserleaks.net
+DOMAIN-SUFFIX,browserleaks.org
+DOMAIN-SUFFIX,dnscheck.tools
+DOMAIN-SUFFIX,dnsleaktest.com
+DOMAIN-SUFFIX,dnsleaktest.org
+
+# 网络测速相关
+DOMAIN-SUFFIX,fast.com
+DOMAIN-SUFFIX,openspeedtest.com
+DOMAIN-SUFFIX,ovh.net
+DOMAIN-SUFFIX,proof.ovh.net
+DOMAIN-SUFFIX,speed.cloudflare.com
+DOMAIN-SUFFIX,speedtest.com
+DOMAIN-SUFFIX,speedtest.net
+DOMAIN-SUFFIX,speedtestcustom.com
+DOMAIN-SUFFIX,testmy.net
+ 
+# Google Fiber Speedtest相关
+DOMAIN-SUFFIX,fiber.google.com
+DOMAIN-SUFFIX,googlefiber.com
+DOMAIN-SUFFIX,googlefiber.net
+
+# 隐私和匿名性测试
+DOMAIN-SUFFIX,browserscan.net
+DOMAIN-SUFFIX,incolumitas.com
+DOMAIN-SUFFIX,skk.moe
+DOMAIN-SUFFIX,trace.moe
+DOMAIN-SUFFIX,whoer.net
+DOMAIN-SUFFIX,ping0.cc
+
+# 工具和服务
+DOMAIN-SUFFIX,addr.tools
+DOMAIN-SUFFIX,check-host.net
+DOMAIN-SUFFIX,dnsstuff.com
+DOMAIN-SUFFIX,maxmind.com
+DOMAIN-SUFFIX,null-addr.biz
+DOMAIN-SUFFIX,null-addr.com
+DOMAIN-SUFFIX,null-addr.info
+DOMAIN-SUFFIX,null-addr.net
+DOMAIN-SUFFIX,null-addr.org
+DOMAIN-SUFFIX,sspanel.net
+DOMAIN-SUFFIX,surfshark.com
+DOMAIN-SUFFIX,surfsharkdns.com
+DOMAIN-SUFFIX,test-ipv6.com
+DOMAIN-SUFFIX,ustc.edu.cn
+DOMAIN-SUFFIX,vultr.com
+DOMAIN-SUFFIX,workers.dev
